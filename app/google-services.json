@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "904658747289",
+    "firebase_url": "https://student-analyzer-c3286-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "student-analyzer-c3286",
+    "storage_bucket": "student-analyzer-c3286.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904658747289:android:aae84593f531acdc2b1d08",
+        "android_client_info": {
+          "package_name": "com.example.studentperformanceanalyzer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "904658747289-ikj6gj2b5186ka45e586q5rks4p1q8c0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFFCDJ9eJ0vQLJ-ZvEr0h_50l2W62Op1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "904658747289-ikj6gj2b5186ka45e586q5rks4p1q8c0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">StudentPerformanceAnalyzer</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+
+
+    <string-array name="platform_options">
+        <item>Instagram</item>
+        <item>Facebook</item>
+        <item>Twitter</item>
+        <item>TikTok</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="purpose_options">
+        <item>Entertainment</item>
+        <item>Education</item>
+        <item>Socializing</item>
+        <item>News</item>
+    </string-array>
+
+    <string-array name="frequency_options">
+        <item>1-2 times/day</item>
+        <item>3-5 times/day</item>
+        <item>More than 5 times/day</item>
+    </string-array>
+
+    <string-array name="gender_options">
+        <item>Female</item>
+        <item>Male</item>
+        <item>Prefer not to say</item>
+    </string-array>
+</resources>
