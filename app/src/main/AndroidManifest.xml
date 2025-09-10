@@ -15,7 +15,6 @@
         android:theme="@style/Theme.StudentPerformanceAnalyzer"
         tools:targetApi="31">
 
-        <!-- SplashActivity is now the starting screen of the app -->
         <activity
             android:name=".SplashActivity"
             android:exported="true">
@@ -25,7 +24,6 @@
             </intent-filter>
         </activity>
 
-        <!-- Other Activities (no longer launchers) -->
         <activity
             android:name=".DashboardActivity"
             android:exported="false" />
@@ -35,12 +33,8 @@
         <activity
             android:name=".SignUpActivity"
             android:exported="false" />
-        <!-- ... add all your other existing activities here ... -->
         <activity
             android:name=".AnalyzerActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ResultsActivity"
             android:exported="false" />
         <activity
             android:name=".FocusTimerActivity"
@@ -55,17 +49,20 @@
             android:name=".TasksActivity"
             android:exported="false" />
         <activity
-            android:name=".RemindersActivity"
-            android:exported="false" />
-        <activity
             android:name=".AnalyticsActivity"
             android:exported="false" />
         <activity
             android:name=".HistoryDetailActivity"
             android:exported="false" />
+        <activity
+            android:name=".ProfileSetupActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BalanceAnalyzerActivity"
+            android:exported="false" />
 
-        <!-- Notification Receiver -->
-        <receiver android:name=".NotificationReceiver" />
+
+        <receiver android:name=".NotificationReceiver" android:exported="false" />
 
     </application>
 

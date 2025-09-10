@@ -1,7 +1,6 @@
 package com.example.studentperformanceanalyzer;
 
 import android.content.Context;
-import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -10,36 +9,46 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
 
-public class HistoryAdapter extends RecyclerView.Adapter<HistoryAdapter.HistoryViewHolder> {
+public class HistoryAdapter extends RecyclerView.Adapter<HistoryAdapter.ViewHolder> {
 
-    private final List<AnalysisEntry> entryList;
-    private final Context context;
+    private Context context;
+    private List<Entry> entryList;
 
-    public HistoryAdapter(List<AnalysisEntry> entryList, HistoryActivity context) {
-        this.entryList = entryList;
+    public HistoryAdapter(Context context, List<Entry> entryList) {
         this.context = context;
+        this.entryList = entryList;
     }
 
     @NonNull
     @Override
-    public HistoryViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_history_entry, parent, false);
-        return new HistoryViewHolder(view);
+    public ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View view = LayoutInflater.from(context).inflate(R.layout.list_item_entry, parent, false);
+        return new ViewHolder(view);
     }
 
     @Override
-    public void onBindViewHolder(@NonNull HistoryViewHolder holder, int position) {
-        AnalysisEntry entry = entryList.get(position);
-        holder.tvDate.setText(entry.getFormattedDate());
-        holder.tvStudyTime.setText("Study: " + entry.getStudyTime() + " hrs");
-        holder.tvScreenTime.setText("Screen: " + entry.getScreenTime() + " hrs");
+    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
+        Entry entry = entryList.get(position);
 
-        // Set the click listener on the item view
-        holder.itemView.setOnClickListener(v -> {
-            Intent intent = new Intent(context, HistoryDetailActivity.class);
-            intent.putExtra("ENTRY_KEY", entry.getKey()); // Pass the unique key
-            context.startActivity(intent);
-        });
+        holder.tvDate.setText("Date: " + entry.getDate());
+        holder.tvScore.setText("Score: " + entry.getBalanceScore() + "/100");
+
+        String dataDetails = "• Sleep: " + entry.getSleepHours() + "h | Study: " + entry.getStudyHours() + "h | Screen: " + entry.getScreenTimeHours() + "h\n" +
+                "• Exercise: " + (int)entry.getExerciseMins() + "m | Hobby: " + (int)entry.getHobbyMins() + "m | Relax: " + (int)entry.getRelaxationMins() + "m\n" +
+                "• Platform: " + entry.getSocialPlatform() + " (" + entry.getPrimaryUsage() + ")";
+        holder.tvDataDetails.setText(dataDetails);
+
+        // Format suggestions with bullet points
+        String[] suggestions = entry.getSuggestions().split(";;");
+        StringBuilder suggestionsFormatted = new StringBuilder();
+        for (String s : suggestions) {
+            suggestionsFormatted.append("• ").append(s).append("\n");
+        }
+        // Remove the last newline character
+        if (suggestionsFormatted.length() > 0) {
+            suggestionsFormatted.setLength(suggestionsFormatted.length() - 1);
+        }
+        holder.tvSuggestions.setText(suggestionsFormatted.toString());
     }
 
     @Override
@@ -47,14 +56,15 @@ public class HistoryAdapter extends RecyclerView.Adapter<HistoryAdapter.HistoryV
         return entryList.size();
     }
 
-    static class HistoryViewHolder extends RecyclerView.ViewHolder {
-        TextView tvDate, tvStudyTime, tvScreenTime;
+    public static class ViewHolder extends RecyclerView.ViewHolder {
+        TextView tvDate, tvScore, tvDataDetails, tvSuggestions;
 
-        public HistoryViewHolder(@NonNull View itemView) {
+        public ViewHolder(@NonNull View itemView) {
             super(itemView);
             tvDate = itemView.findViewById(R.id.tv_date);
-            tvStudyTime = itemView.findViewById(R.id.tv_study_time_history);
-            tvScreenTime = itemView.findViewById(R.id.tv_screen_time_history);
+            tvScore = itemView.findViewById(R.id.tv_score);
+            tvDataDetails = itemView.findViewById(R.id.tv_data_details);
+            tvSuggestions = itemView.findViewById(R.id.tv_suggestions);
         }
     }
 }

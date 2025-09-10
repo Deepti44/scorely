@@ -77,7 +77,8 @@ public class HistoryDetailActivity extends AppCompatActivity {
     private void populateUI(AnalysisEntry entry) {
         tvDate.setText(entry.getFormattedDate());
 
-        boolean isGoodPerformance = entry.getStudyTime() > entry.getScreenTime();
+        // FIX: Access public fields directly
+        boolean isGoodPerformance = entry.studyTime > entry.screenTime;
 
         if (isGoodPerformance) {
             tvPerformanceResult.setText("Good");
@@ -93,9 +94,10 @@ public class HistoryDetailActivity extends AppCompatActivity {
 
     private void setupBarChart(AnalysisEntry entry) {
         ArrayList<BarEntry> entries = new ArrayList<>();
-        entries.add(new BarEntry(0, entry.getStudyTime()));
-        entries.add(new BarEntry(1, entry.getScreenTime()));
-        entries.add(new BarEntry(2, entry.getSleepTime()));
+        // FIX: Access public fields directly
+        entries.add(new BarEntry(0, entry.studyTime));
+        entries.add(new BarEntry(1, entry.screenTime));
+        entries.add(new BarEntry(2, entry.sleepTime));
 
         BarDataSet dataSet = new BarDataSet(entries, "Hours");
         dataSet.setColors(new int[]{Color.BLUE, Color.RED, Color.GREEN});

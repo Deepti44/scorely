@@ -5,17 +5,26 @@ import java.util.Date;
 import java.util.Locale;
 
 public class AnalysisEntry {
-    // These fields must be public for Firebase to work correctly
+    // Original fields
     public float studyTime;
     public float screenTime;
     public float sleepTime;
     public long timestamp;
-    public String key; // To hold the unique key for each entry
+    public String key;
 
-    // An empty constructor is required for Firebase
+    // Expanded fields for Daily Balance Score
+    public float exerciseTime; // in minutes
+    public float hobbyTime; // in minutes
+    public float relaxationTime; // in minutes
+    public float socialTime; // in minutes
+    public float waterIntake; // in glasses
+    public String mealPattern;
+
     public AnalysisEntry() {
+        // Required empty constructor
     }
 
+    // Constructor for original feature
     public AnalysisEntry(float studyTime, float screenTime, float sleepTime) {
         this.studyTime = studyTime;
         this.screenTime = screenTime;
@@ -23,34 +32,16 @@ public class AnalysisEntry {
         this.timestamp = System.currentTimeMillis();
     }
 
-    // --- GETTER METHODS ---
-    // These are needed for other parts of the app to access the data.
-    public float getStudyTime() {
-        return studyTime;
-    }
-
-    public float getScreenTime() {
-        return screenTime;
-    }
-
-    public float getSleepTime() {
-        return sleepTime;
-    }
-
-    public long getTimestamp() {
-        return timestamp;
-    }
-
-    public String getKey() {
-        return key;
-    }
-
     // --- SETTER METHOD ---
     public void setKey(String key) {
         this.key = key;
     }
 
-    // Helper method to get a nicely formatted date string
+    // --- GETTER METHOD ---
+    public String getKey() {
+        return key;
+    }
+
     public String getFormattedDate() {
         SimpleDateFormat sdf = new SimpleDateFormat("MMM dd, yyyy", Locale.getDefault());
         return sdf.format(new Date(timestamp));

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/dash_bg">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Balance Analyzer"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/green_text"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Sleep Hours"/>
+                    <TextView android:id="@+id/tv_sleep_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="8.0 hrs"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_sleep" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0.0" android:valueTo="12.0" android:stepSize="0.5" android:value="8.0"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Study Hours"/>
+                    <TextView android:id="@+id/tv_study_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4.0 hrs"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_study" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0.0" android:valueTo="12.0" android:stepSize="0.5" android:value="4.0"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Screen Time Hours"/>
+                    <TextView android:id="@+id/tv_screen_time_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2.0 hrs"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_screen_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0.0" android:valueTo="12.0" android:stepSize="0.5" android:value="2.0"/>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Exercise / Physical Activity"/>
+                    <TextView android:id="@+id/tv_exercise_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30 mins"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_exercise" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0" android:valueTo="180" android:stepSize="15" android:value="30"/>
+
+                <EditText
+                    android:id="@+id/et_water_intake"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Water Intake (glasses)"
+                    android:inputType="numberDecimal"
+                    android:layout_marginTop="16dp"/>
+
+                <Spinner
+                    android:id="@+id/spinner_meal_pattern"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="8dp"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <Button
+            android:id="@+id/btn_calculate_balance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate &amp; Save Score"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/dark_green"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_balance_results"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginTop="16dp"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    android:id="@+id/tv_balance_score"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Your daily balance score is --/100"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+
+                <com.github.mikephil.charting.charts.PieChart
+                    android:id="@+id/pie_chart_balance"
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

@@ -14,7 +14,7 @@
         android:orientation="vertical"
         android:padding="16dp">
 
-        <!-- Input Form Section -->
+        <!-- Card for Data Entry -->
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -32,135 +32,59 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="center_horizontal"
                     android:layout_marginBottom="16dp"
-                    android:text="Student Performance Analyzer"
+                    android:text="Add Today's Entry"
                     android:textColor="#333"
                     android:textSize="24sp"
                     android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Time on social media (hours/day):" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sleep Hours:" />
+                <EditText android:id="@+id/editTextSleepTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="e.g., 8" android:inputType="numberDecimal" android:padding="12dp" />
 
-                <EditText
-                    android:id="@+id/editTextSocialMediaTime"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_edittext_background"
-                    android:hint="e.g., 3.5"
-                    android:inputType="numberDecimal"
-                    android:padding="12dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Study Hours:" />
+                <EditText android:id="@+id/editTextStudyTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="e.g., 4" android:inputType="numberDecimal" android:padding="12dp" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Study time (hours/day):" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Screen Time Hours:" />
+                <EditText android:id="@+id/editTextSocialMediaTime" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:hint="e.g., 2" android:inputType="numberDecimal" android:padding="12dp" />
 
-                <EditText
-                    android:id="@+id/editTextStudyTime"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_edittext_background"
-                    android:hint="e.g., 4"
-                    android:inputType="numberDecimal"
-                    android:padding="12dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Exercise / Physical Activity"/>
+                    <TextView android:id="@+id/tv_exercise_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="mins"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_exercise" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0" android:valueTo="180" android:stepSize="15" android:value="30"/>
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Sleep time (hours/day):" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Hobby / Creative Time"/>
+                    <TextView android:id="@+id/tv_hobby_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="mins"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_hobby" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0" android:valueTo="180" android:stepSize="15" android:value="60"/>
 
-                <EditText
-                    android:id="@+id/editTextSleepTime"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_edittext_background"
-                    android:hint="e.g., 7.5"
-                    android:inputType="numberDecimal"
-                    android:padding="12dp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Relaxation / Meditation"/>
+                    <TextView android:id="@+id/tv_relaxation_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="mins"/>
+                </LinearLayout>
+                <com.google.android.material.slider.Slider android:id="@+id/slider_relaxation" android:layout_width="match_parent" android:layout_height="wrap_content" android:valueFrom="0" android:valueTo="180" android:stepSize="15" android:value="15"/>
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Primary Platform Used:" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Most Used Social Media Platform:" android:layout_marginTop="12dp"/>
+                <Spinner android:id="@+id/spinner_social_platform" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginBottom="12dp" android:padding="8dp" />
 
-                <Spinner
-                    android:id="@+id/spinnerPlatformUsed"
-                    android:layout_width="match_parent"
-                    android:layout_height="50dp"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_spinner_background"
-                    android:padding="8dp" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Primary Usage:" />
+                <Spinner android:id="@+id/spinner_primary_usage" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginBottom="12dp" android:padding="8dp" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Primary Purpose of Use:" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Frequency of Use:" />
+                <Spinner android:id="@+id/spinner_frequency" android:layout_width="match_parent" android:layout_height="50dp" android:layout_marginBottom="24dp" android:padding="8dp" />
 
-                <Spinner
-                    android:id="@+id/spinnerPurpose"
-                    android:layout_width="match_parent"
-                    android:layout_height="50dp"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_spinner_background"
-                    android:padding="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Frequency of Use:" />
-
-                <Spinner
-                    android:id="@+id/spinnerFrequency"
-                    android:layout_width="match_parent"
-                    android:layout_height="50dp"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_spinner_background"
-                    android:padding="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Gender:" />
-
-                <Spinner
-                    android:id="@+id/spinnerGender"
-                    android:layout_width="match_parent"
-                    android:layout_height="50dp"
-                    android:layout_marginBottom="12dp"
-                    android:background="@drawable/rounded_spinner_background"
-                    android:padding="8dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Age:" />
-
-                <EditText
-                    android:id="@+id/editTextAge"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="24dp"
-                    android:background="@drawable/rounded_edittext_background"
-                    android:hint="e.g., 19"
-                    android:inputType="number"
-                    android:padding="12dp" />
 
                 <Button
                     android:id="@+id/buttonPredict"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:background="@drawable/rounded_button_background"
                     android:padding="12dp"
-                    android:text="Predict Performance"
+                    android:text="Analyze &amp; Save Entry"
                     android:textColor="@android:color/white" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
-        <!-- Prediction Results Section -->
+        <!-- Card for Results and Charts -->
         <androidx.cardview.widget.CardView
             android:id="@+id/card_results"
             android:layout_width="match_parent"
@@ -179,49 +103,43 @@
                 android:padding="24dp">
 
                 <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Prediction Results"
-                    android:textSize="24sp"
-                    android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="16dp"
-                    android:text="Your predicted academic performance is:" />
-
-                <TextView
                     android:id="@+id/textViewPerformanceResult"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Poor"
-                    android:textSize="48sp"
+                    android:text="Your daily balance score is --/100"
+                    android:textSize="22sp"
                     android:textStyle="bold" />
 
+                <!-- Pie Chart for Time Distribution -->
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="16dp"
-                    android:text="Confidence Score:" />
+                    android:layout_marginTop="24dp"
+                    android:text="Time Distribution (Hours)"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
 
-                <ProgressBar
-                    android:id="@+id/progressBarConfidence"
-                    style="?android:attr/progressBarStyleHorizontal"
+                <com.github.mikephil.charting.charts.PieChart
+                    android:id="@+id/pieChart"
                     android:layout_width="match_parent"
-                    android:layout_height="12dp"
-                    android:layout_marginTop="4dp"
-                    android:max="100"
-                    android:progress="67"
-                    android:progressDrawable="@drawable/custom_progressbar" />
+                    android:layout_height="250dp"
+                    android:layout_marginTop="8dp" />
 
+                <!-- Bar Chart for Wellness Activities -->
                 <TextView
-                    android:id="@+id/textViewConfidenceValue"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="67% confidence" />
+                    android:layout_marginTop="24dp"
+                    android:text="Wellness Activities"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <com.github.mikephil.charting.charts.BarChart
+                    android:id="@+id/barChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="250dp"
+                    android:layout_marginTop="8dp" />
+
 
                 <TextView
                     android:layout_width="wrap_content"
@@ -236,110 +154,11 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:background="@drawable/rounded_suggestions_background"
                     android:orientation="vertical"
                     android:padding="16dp" />
             </LinearLayout>
         </androidx.cardview.widget.CardView>
 
-        <!-- Performance History Section -->
-        <androidx.cardview.widget.CardView
-            android:id="@+id/card_history"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:visibility="gone"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="8dp"
-            tools:visibility="visible">
-
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="24dp">
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:layout_marginBottom="16dp"
-                    android:text="Performance History"
-                    android:textSize="24sp"
-                    android:textStyle="bold" />
-
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:layout_marginTop="8dp"
-                    android:orientation="horizontal">
-
-                    <View
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:layout_marginEnd="4dp"
-                        android:background="@drawable/circle_green" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        android:text="Good" />
-
-                    <View
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:layout_marginEnd="4dp"
-                        android:background="@drawable/circle_red" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="12dp"
-                        android:text="Poor" />
-
-                    <View
-                        android:layout_width="16dp"
-                        android:layout_height="16dp"
-                        android:layout_marginEnd="4dp"
-                        android:background="@drawable/circle_gray" />
-
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="No Data" />
-                </LinearLayout>
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:layout_marginTop="24dp"
-                    android:text="Overall Distribution"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
-
-                <com.github.mikephil.charting.charts.PieChart
-                    android:id="@+id/pieChart"
-                    android:layout_width="match_parent"
-                    android:layout_height="250dp" />
-
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="center_horizontal"
-                    android:layout_marginTop="16dp"
-                    android:text="Monthly Trend"
-                    android:textSize="18sp"
-                    android:textStyle="bold" />
-
-                <com.github.mikephil.charting.charts.BarChart
-                    android:id="@+id/barChart"
-                    android:layout_width="match_parent"
-                    android:layout_height="250dp" />
-            </LinearLayout>
-        </androidx.cardview.widget.CardView>
-
     </LinearLayout>
 </ScrollView>
+

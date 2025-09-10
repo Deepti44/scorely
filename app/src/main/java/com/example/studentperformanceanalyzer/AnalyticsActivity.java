@@ -18,6 +18,8 @@ import com.github.mikephil.charting.data.Entry;
 import com.github.mikephil.charting.data.LineData;
 import com.github.mikephil.charting.data.LineDataSet;
 import com.github.mikephil.charting.formatter.IndexAxisValueFormatter;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
 import com.google.firebase.database.DataSnapshot;
 import com.google.firebase.database.DatabaseError;
 import com.google.firebase.database.DatabaseReference;
@@ -34,7 +36,7 @@ public class AnalyticsActivity extends AppCompatActivity {
     private TextView tvCompletedTasks, tvOngoingTasks;
     private BarChart barChartDaily;
     private LineChart lineChartProgress;
-    private DatabaseReference databaseReference;
+    private DatabaseReference entriesReference, tasksReference;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -51,12 +53,18 @@ public class AnalyticsActivity extends AppCompatActivity {
         barChartDaily = findViewById(R.id.barChartDaily);
         lineChartProgress = findViewById(R.id.lineChartProgress);
 
-        databaseReference = FirebaseDatabase.getInstance().getReference("entries");
-        loadAnalyticsData();
+        FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
+        if (currentUser != null) {
+            String userId = currentUser.getUid();
+            entriesReference = FirebaseDatabase.getInstance().getReference("entries").child(userId);
+            tasksReference = FirebaseDatabase.getInstance().getReference("users").child(userId).child("tasks");
+            loadAnalyticsData();
+        }
     }
 
     private void loadAnalyticsData() {
-        databaseReference.orderByChild("timestamp").addListenerForSingleValueEvent(new ValueEventListener() {
+        // Load entries for charts
+        entriesReference.orderByChild("timestamp").addListenerForSingleValueEvent(new ValueEventListener() {
             @Override
             public void onDataChange(@NonNull DataSnapshot snapshot) {
                 List<AnalysisEntry> entries = new ArrayList<>();
@@ -66,7 +74,8 @@ public class AnalyticsActivity extends AppCompatActivity {
                         entries.add(entry);
                     }
                 }
-                processData(entries);
+                setupBarChart(entries);
+                setupLineChart(entries);
             }
 
             @Override
@@ -74,27 +83,32 @@ public class AnalyticsActivity extends AppCompatActivity {
                 // Handle error
             }
         });
-    }
 
-    private void processData(List<AnalysisEntry> entries) {
-        if (entries.isEmpty()) return;
-
-        int completedTasks = 0;
-        int ongoingTasks = 0;
-
-        for (AnalysisEntry entry : entries) {
-            if (entry.studyTime > entry.screenTime) {
-                completedTasks++;
-            } else {
-                ongoingTasks++;
+        // Load tasks for overview
+        tasksReference.addValueEventListener(new ValueEventListener() {
+            @Override
+            public void onDataChange(@NonNull DataSnapshot snapshot) {
+                int completed = 0;
+                int ongoing = 0;
+                for (DataSnapshot taskSnapshot : snapshot.getChildren()) {
+                    Task task = taskSnapshot.getValue(Task.class);
+                    if (task != null) {
+                        if (task.isCompleted) {
+                            completed++;
+                        } else {
+                            ongoing++;
+                        }
+                    }
+                }
+                tvCompletedTasks.setText(String.valueOf(completed));
+                tvOngoingTasks.setText(String.valueOf(ongoing));
             }
-        }
 
-        tvCompletedTasks.setText(String.valueOf(completedTasks));
-        tvOngoingTasks.setText(String.valueOf(ongoingTasks));
-
-        setupBarChart(entries);
-        setupLineChart(entries);
+            @Override
+            public void onCancelled(@NonNull DatabaseError error) {
+                // Handle error
+            }
+        });
     }
 
     private void setupBarChart(List<AnalysisEntry> entries) {

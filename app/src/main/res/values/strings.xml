@@ -29,4 +29,12 @@
         <item>Male</item>
         <item>Prefer not to say</item>
     </string-array>
+
+    <string-array name="meal_pattern_options">
+        <item>Regular &amp; Healthy</item>
+        <item>Irregular &amp; Healthy</item>
+        <item>Regular &amp; Junk</item>
+        <item>Irregular &amp; Junk</item>
+    </string-array>
+
 </resources>

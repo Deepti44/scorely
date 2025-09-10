@@ -1,3 +1,4 @@
+
 package com.example.studentperformanceanalyzer;
 
 import android.app.NotificationChannel;
@@ -13,6 +14,12 @@ public class NotificationReceiver extends BroadcastReceiver {
     public void onReceive(Context context, Intent intent) {
         NotificationManager notificationManager = (NotificationManager) context.getSystemService(Context.NOTIFICATION_SERVICE);
         String channelId = "reminder_channel";
+
+        String title = intent.getStringExtra("REMINDER_TITLE");
+        if (title == null || title.isEmpty()) {
+            title = "Task Reminder";
+        }
+
         String note = intent.getStringExtra("REMINDER_NOTE");
         if (note == null || note.isEmpty()) {
             note = "Don't forget your task!";
@@ -25,7 +32,7 @@ public class NotificationReceiver extends BroadcastReceiver {
 
         NotificationCompat.Builder builder = new NotificationCompat.Builder(context, channelId)
                 .setSmallIcon(R.drawable.notifications)
-                .setContentTitle("Task Reminder")
+                .setContentTitle(title)
                 .setContentText(note)
                 .setPriority(NotificationCompat.PRIORITY_DEFAULT)
                 .setAutoCancel(true);
