@@ -11,8 +11,6 @@ import java.util.List;
 
 public class DatabaseHelper extends SQLiteOpenHelper {
 
-    // Database Info
-    private static final String DATABASE_NAME = "DigitalWellbeing.db";
     private static final int DATABASE_VERSION = 1;
 
     // Table Name
@@ -33,8 +31,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     private static final String KEY_BALANCE_SCORE = "balance_score";
     private static final String KEY_SUGGESTIONS = "suggestions";
 
-    public DatabaseHelper(Context context) {
-        super(context, DATABASE_NAME, null, DATABASE_VERSION);
+    public DatabaseHelper(Context context, String userId) {
+        super(context, "DigitalWellbeing_" + userId + ".db", null, DATABASE_VERSION);
     }
 
     // Called when the database is created for the first time.
@@ -63,13 +61,11 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
         if (oldVersion != newVersion) {
-            // Simplest implementation is to drop all old tables and recreate them
             db.execSQL("DROP TABLE IF EXISTS " + TABLE_ENTRIES);
             onCreate(db);
         }
     }
 
-    // Insert a new entry into the database
     public void addEntry(String date, float sleep, float study, float screenTime, float exercise, float hobby, float relaxation, String platform, String usage, String freq, int score, String suggestions) {
         SQLiteDatabase db = this.getWritableDatabase();
 
@@ -87,12 +83,10 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         values.put(KEY_BALANCE_SCORE, score);
         values.put(KEY_SUGGESTIONS, suggestions);
 
-        // Inserting Row
         db.insert(TABLE_ENTRIES, null, values);
-        db.close(); // Closing database connection
+        db.close();
     }
 
-    // Get all entries from the database
     public List<Entry> getAllEntries() {
         List<Entry> entries = new ArrayList<>();
         String SELECT_QUERY = "SELECT * FROM " + TABLE_ENTRIES + " ORDER BY " + KEY_DATE + " DESC";
@@ -101,19 +95,19 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
         if (cursor.moveToFirst()) {
             do {
-                int id = cursor.getInt(cursor.getColumnIndexOrThrow(KEY_ID));
-                String date = cursor.getString(cursor.getColumnIndexOrThrow(KEY_DATE));
-                float sleep = cursor.getFloat(cursor.getColumnIndexOrThrow(KEY_SLEEP_HOURS));
-                float study = cursor.getFloat(cursor.getColumnIndexOrThrow(KEY_STUDY_HOURS));
-                float screenTime = cursor.getFloat(cursor.getColumnIndexOrThrow(KEY_SCREEN_TIME_HOURS));
-                float exercise = cursor.getFloat(cursor.getColumnIndexOrThrow(KEY_EXERCISE_MINS));
-                float hobby = cursor.getFloat(cursor.getColumnIndexOrThrow(KEY_HOBBY_MINS));
-                float relaxation = cursor.getFloat(cursor.getColumnIndexOrThrow(KEY_RELAXATION_MINS));
-                String platform = cursor.getString(cursor.getColumnIndexOrThrow(KEY_SOCIAL_PLATFORM));
-                String usage = cursor.getString(cursor.getColumnIndexOrThrow(KEY_PRIMARY_USAGE));
-                String freq = cursor.getString(cursor.getColumnIndexOrThrow(KEY_FREQUENCY));
-                int score = cursor.getInt(cursor.getColumnIndexOrThrow(KEY_BALANCE_SCORE));
-                String suggestions = cursor.getString(cursor.getColumnIndexOrThrow(KEY_SUGGESTIONS));
+                int id = cursor.getColumnIndex(KEY_ID) != -1 ? cursor.getInt(cursor.getColumnIndex(KEY_ID)) : -1;
+                String date = cursor.getColumnIndex(KEY_DATE) != -1 ? cursor.getString(cursor.getColumnIndex(KEY_DATE)) : "";
+                float sleep = cursor.getColumnIndex(KEY_SLEEP_HOURS) != -1 ? cursor.getFloat(cursor.getColumnIndex(KEY_SLEEP_HOURS)) : 0f;
+                float study = cursor.getColumnIndex(KEY_STUDY_HOURS) != -1 ? cursor.getFloat(cursor.getColumnIndex(KEY_STUDY_HOURS)) : 0f;
+                float screenTime = cursor.getColumnIndex(KEY_SCREEN_TIME_HOURS) != -1 ? cursor.getFloat(cursor.getColumnIndex(KEY_SCREEN_TIME_HOURS)) : 0f;
+                float exercise = cursor.getColumnIndex(KEY_EXERCISE_MINS) != -1 ? cursor.getFloat(cursor.getColumnIndex(KEY_EXERCISE_MINS)) : 0f;
+                float hobby = cursor.getColumnIndex(KEY_HOBBY_MINS) != -1 ? cursor.getFloat(cursor.getColumnIndex(KEY_HOBBY_MINS)) : 0f;
+                float relaxation = cursor.getColumnIndex(KEY_RELAXATION_MINS) != -1 ? cursor.getFloat(cursor.getColumnIndex(KEY_RELAXATION_MINS)) : 0f;
+                String platform = cursor.getColumnIndex(KEY_SOCIAL_PLATFORM) != -1 ? cursor.getString(cursor.getColumnIndex(KEY_SOCIAL_PLATFORM)) : "";
+                String usage = cursor.getColumnIndex(KEY_PRIMARY_USAGE) != -1 ? cursor.getString(cursor.getColumnIndex(KEY_PRIMARY_USAGE)) : "";
+                String freq = cursor.getColumnIndex(KEY_FREQUENCY) != -1 ? cursor.getString(cursor.getColumnIndex(KEY_FREQUENCY)) : "";
+                int score = cursor.getColumnIndex(KEY_BALANCE_SCORE) != -1 ? cursor.getInt(cursor.getColumnIndex(KEY_BALANCE_SCORE)) : 0;
+                String suggestions = cursor.getColumnIndex(KEY_SUGGESTIONS) != -1 ? cursor.getString(cursor.getColumnIndex(KEY_SUGGESTIONS)) : "";
 
                 Entry entry = new Entry(id, date, sleep, study, screenTime, exercise, hobby, relaxation, platform, usage, freq, score, suggestions);
                 entries.add(entry);
@@ -126,7 +120,21 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     }
 
     public List<String> getAllEntryDates() {
-        return java.util.Collections.emptyList();
+        List<String> dates = new ArrayList<>();
+        String SELECT_QUERY = "SELECT " + KEY_DATE + " FROM " + TABLE_ENTRIES;
+        SQLiteDatabase db = this.getReadableDatabase();
+        Cursor cursor = db.rawQuery(SELECT_QUERY, null);
+
+        if (cursor.moveToFirst()) {
+            do {
+                if (cursor.getColumnIndex(KEY_DATE) != -1) {
+                    dates.add(cursor.getString(cursor.getColumnIndex(KEY_DATE)));
+                }
+            } while (cursor.moveToNext());
+        }
+
+        cursor.close();
+        db.close();
+        return dates;
     }
 }
-

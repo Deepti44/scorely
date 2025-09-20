@@ -1,9 +1,2869 @@
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="24dp"
-    android:height="24dp"
-    android:viewportWidth="24.0"
-    android:viewportHeight="24.0">
-    <path
-        android:fillColor="#FF000000"
-        android:pathData="M17.3,13.43c-1.35,2.45 -3.7,4.03 -5.41,4.03 -2.21,0 -4,-1.79 -4,-4s1.79,-4 4,-4c0.58,0 1.13,0.13 1.62,0.35C14.16,7.4 15,5.33 15,3c0,-2.23 -2.02,-3 -2.02,-3C10.5,2.18 8.47,4.23 8.53,6.65c0.05,2.02 1.51,3.74 1.51,3.74s-1.88,0.35 -2.98,1.15C4.79,13.2 4,16.23 4,18c0,2.21 1.79,4 4,4s4,-1.79 4,-4c0,-1.77 -1.21,-3.24 -2.77,-3.76 -0.16,-1.33 0.33,-2.55 1.07,-3.81z"/>
+<vector xmlns:aapt="http://schemas.android.com/aapt" xmlns:android="http://schemas.android.com/apk/res/android" android:height="24dp" android:viewportHeight="3300" android:viewportWidth="4800" android:width="34.909092dp">
+      
+    <path android:pathData="M-480,-330h5760v3960h-5760z">
+            
+        <aapt:attr name="android:fillColor">
+                  
+            <gradient android:centerX="2400" android:centerY="1650" android:gradientRadius="2908.1" android:type="radial">
+                        
+                <item android:color="#FFFFFFFF" android:offset="0"/>
+                        
+                <item android:color="#FFFEFEFE" android:offset="0.1"/>
+                        
+                <item android:color="#FFFDFDFD" android:offset="0.2"/>
+                        
+                <item android:color="#FFFCFCFC" android:offset="0.2"/>
+                        
+                <item android:color="#FFFCFCFC" android:offset="0.3"/>
+                        
+                <item android:color="#FFFBFBFB" android:offset="0.3"/>
+                        
+                <item android:color="#FFFBFBFB" android:offset="0.3"/>
+                        
+                <item android:color="#FFFAFAFA" android:offset="0.3"/>
+                        
+                <item android:color="#FFFAFAFA" android:offset="0.3"/>
+                        
+                <item android:color="#FFF9F9F9" android:offset="0.4"/>
+                        
+                <item android:color="#FFF8F8F8" android:offset="0.4"/>
+                        
+                <item android:color="#FFF7F7F7" android:offset="0.4"/>
+                        
+                <item android:color="#FFF7F7F7" android:offset="0.4"/>
+                        
+                <item android:color="#FFF6F6F6" android:offset="0.4"/>
+                        
+                <item android:color="#FFF5F5F5" android:offset="0.4"/>
+                        
+                <item android:color="#FFF5F5F5" android:offset="0.5"/>
+                        
+                <item android:color="#FFF4F4F4" android:offset="0.5"/>
+                        
+                <item android:color="#FFF3F3F3" android:offset="0.5"/>
+                        
+                <item android:color="#FFF3F3F3" android:offset="0.5"/>
+                        
+                <item android:color="#FFF2F2F2" android:offset="0.5"/>
+                        
+                <item android:color="#FFF1F1F1" android:offset="0.5"/>
+                        
+                <item android:color="#FFF1F1F1" android:offset="0.5"/>
+                        
+                <item android:color="#FFF0F0F0" android:offset="0.6"/>
+                        
+                <item android:color="#FFEFEFEF" android:offset="0.6"/>
+                        
+                <item android:color="#FFEFEFEF" android:offset="0.6"/>
+                        
+                <item android:color="#FFEEEEEE" android:offset="0.6"/>
+                        
+                <item android:color="#FFEDEDED" android:offset="0.6"/>
+                        
+                <item android:color="#FFECECEC" android:offset="0.6"/>
+                        
+                <item android:color="#FFECECEC" android:offset="0.6"/>
+                        
+                <item android:color="#FFEBEBEB" android:offset="0.6"/>
+                        
+                <item android:color="#FFEBEBEB" android:offset="0.6"/>
+                        
+                <item android:color="#FFEAEAEA" android:offset="0.6"/>
+                        
+                <item android:color="#FFE9E9E9" android:offset="0.7"/>
+                        
+                <item android:color="#FFE9E9E9" android:offset="0.7"/>
+                        
+                <item android:color="#FFE8E8E8" android:offset="0.7"/>
+                        
+                <item android:color="#FFE8E8E8" android:offset="0.7"/>
+                        
+                <item android:color="#FFE7E7E7" android:offset="0.7"/>
+                        
+                <item android:color="#FFE7E7E7" android:offset="0.7"/>
+                        
+                <item android:color="#FFE6E6E6" android:offset="0.7"/>
+                        
+                <item android:color="#FFE6E6E6" android:offset="0.7"/>
+                        
+                <item android:color="#FFE5E5E5" android:offset="0.7"/>
+                        
+                <item android:color="#FFE4E4E4" android:offset="0.7"/>
+                        
+                <item android:color="#FFE4E4E4" android:offset="0.7"/>
+                        
+                <item android:color="#FFE3E3E3" android:offset="0.7"/>
+                        
+                <item android:color="#FFE3E3E3" android:offset="0.8"/>
+                        
+                <item android:color="#FFE2E2E2" android:offset="0.8"/>
+                        
+                <item android:color="#FFE1E1E1" android:offset="0.8"/>
+                        
+                <item android:color="#FFE0E0E0" android:offset="0.8"/>
+                        
+                <item android:color="#FFDFDFDF" android:offset="0.8"/>
+                        
+                <item android:color="#FFDEDEDE" android:offset="0.8"/>
+                        
+                <item android:color="#FFDDDDDD" android:offset="0.8"/>
+                        
+                <item android:color="#FFDDDDDD" android:offset="0.8"/>
+                        
+                <item android:color="#FFDCDCDC" android:offset="0.8"/>
+                        
+                <item android:color="#FFDBDBDB" android:offset="0.8"/>
+                        
+                <item android:color="#FFDADADA" android:offset="0.8"/>
+                        
+                <item android:color="#FFDADADA" android:offset="0.9"/>
+                        
+                <item android:color="#FFD9D9D9" android:offset="0.9"/>
+                        
+                <item android:color="#FFD8D8D8" android:offset="0.9"/>
+                        
+                <item android:color="#FFD8D8D8" android:offset="0.9"/>
+                        
+                <item android:color="#FFD7D7D7" android:offset="0.9"/>
+                        
+                <item android:color="#FFD7D7D7" android:offset="0.9"/>
+                        
+                <item android:color="#FFD7D7D7" android:offset="0.9"/>
+                        
+                <item android:color="#FFD6D6D6" android:offset="0.9"/>
+                        
+                <item android:color="#FFD6D6D6" android:offset="0.9"/>
+                        
+                <item android:color="#FFD6D6D6" android:offset="0.9"/>
+                        
+                <item android:color="#FFD5D5D5" android:offset="0.9"/>
+                        
+                <item android:color="#FFD5D5D5" android:offset="0.9"/>
+                        
+                <item android:color="#FFD4D4D4" android:offset="0.9"/>
+                        
+                <item android:color="#FFD3D3D3" android:offset="0.9"/>
+                        
+                <item android:color="#FFD2D2D2" android:offset="0.9"/>
+                        
+                <item android:color="#FFD2D2D2" android:offset="0.9"/>
+                        
+                <item android:color="#FFD1D1D1" android:offset="0.9"/>
+                        
+                <item android:color="#FFD1D1D1" android:offset="0.9"/>
+                        
+                <item android:color="#FFD1D1D1" android:offset="1"/>
+                        
+                <item android:color="#FFD0D0D0" android:offset="1"/>
+                        
+                <item android:color="#FFCFCFCF" android:offset="1"/>
+                        
+                <item android:color="#FFCFCFCF" android:offset="1"/>
+                        
+                <item android:color="#FFCECECE" android:offset="1"/>
+                        
+                <item android:color="#FFCECECE" android:offset="1"/>
+                        
+                <item android:color="#FFCDCDCD" android:offset="1"/>
+                        
+                <item android:color="#FFCCCCCC" android:offset="1"/>
+                        
+                <item android:color="#FFCCCCCC" android:offset="1"/>
+                      
+            </gradient>
+                
+        </aapt:attr>
+          
+    </path>
+      
+    <group>
+            
+        <clip-path android:pathData="M378,2176L381,2176L381,2189L378,2189ZM378,2176"/>
+            
+        <group>
+                  
+            <clip-path android:pathData="M379.1,2189C378.6,2184.7 379.1,2180.4 380.3,2176C379.7,2180.3 379.3,2184.6 379.1,2189ZM379.1,2189"/>
+                  
+            <group>
+                        
+                <clip-path android:pathData="M379.1,2189C378.6,2184.7 379.1,2180.4 380.3,2176C379.7,2180.3 379.3,2184.6 379.1,2189"/>
+                        
+                <path android:fillType="nonZero" android:pathData="M384.5,2177.6L378.8,2175.5L374.4,2187.4L380.1,2189.5ZM384.5,2177.6">
+                              
+                    <aapt:attr name="android:fillColor">
+                                    
+                        <gradient android:endX="377.5" android:endY="2188.6" android:startX="381.9" android:startY="2176.6" android:type="linear">
+                                          
+                            <item android:color="#FFFF2300" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2400" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2700" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2800" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2900" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2B00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2C00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3300" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3500" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3500" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3700" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3900" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4800" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4900" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4B00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4C00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4C00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4D00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5F00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6000" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6100" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7200" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7500" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7600" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF8500" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8800" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8C00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9400" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9400" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9800" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9A00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9B00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9D00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9E00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA600" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA900" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAB00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAD00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAE00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFB000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFB000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB200" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB400" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBA00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBD00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBE00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC400" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC800" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD000" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD400" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFD900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFDA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFDB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDD00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE600" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE900" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFEA00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFEB00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFEC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFED00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFED00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFEE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFEE00" android:offset="1"/>
+                                        
+                        </gradient>
+                                  
+                    </aapt:attr>
+                            
+                </path>
+                      
+            </group>
+                
+        </group>
+          
+    </group>
+      
+    <group>
+            
+        <clip-path android:pathData="M1730,599L2249,599L2249,1872L1730,1872ZM1730,599"/>
+            
+        <group>
+                  
+            <clip-path android:pathData="M1730.1,1871.5C1735.9,1754.1 1769.1,1637.2 1821.6,1530.2C1847.5,1476.4 1878.5,1425.2 1912.8,1376.4C1921.2,1364 1930.4,1352.3 1939.3,1340.4L1965.7,1305.7C1983.1,1282.8 2000.2,1259.8 2016.5,1236.2C2082,1142.6 2140.3,1043.9 2178.7,937.4C2197.6,884.2 2211.3,829.1 2216.7,772.6C2219.6,744.4 2219.7,715.7 2219.1,686.7C2218.7,672.2 2217.9,657.7 2216.9,643.1L2214.2,599.2C2218.7,613.3 2222.6,627.4 2226.5,641.6C2230.2,655.8 2233.6,670.1 2236.7,684.6C2242.8,713.6 2247.1,743.2 2248.3,773.4C2250.8,833.6 2242.3,894.2 2226.9,952.4C2211.3,1010.7 2188.4,1066.6 2161.6,1120.1C2148.1,1146.8 2133.3,1172.9 2118,1198.4C2102.4,1223.9 2086,1248.8 2069,1273.1C2051.8,1297.4 2034,1321.1 2015.8,1344.4L1988.3,1378.7C1979.4,1389.8 1970.4,1400.9 1961.8,1412.3L1948.8,1429.3L1936.3,1446.7C1927.8,1458.2 1919.9,1470 1911.7,1481.7C1895.9,1505.4 1880.3,1529.3 1865.9,1554C1807.1,1652.1 1762.3,1758.6 1730.1,1871.5ZM1730.1,1871.5"/>
+                  
+            <group>
+                        
+                <clip-path android:pathData="M1730.1,1871.5C1735.9,1754.1 1769.1,1637.2 1821.6,1530.2C1847.5,1476.4 1878.5,1425.2 1912.8,1376.4C1921.2,1364 1930.4,1352.3 1939.3,1340.4L1965.7,1305.7C1983.1,1282.8 2000.2,1259.8 2016.5,1236.2C2082,1142.6 2140.3,1043.9 2178.7,937.4C2197.6,884.2 2211.3,829.1 2216.7,772.6C2219.6,744.4 2219.7,715.7 2219.1,686.7C2218.7,672.2 2217.9,657.7 2216.9,643.1L2214.2,599.2C2218.7,613.3 2222.6,627.4 2226.5,641.6C2230.2,655.8 2233.6,670.1 2236.7,684.6C2242.8,713.6 2247.1,743.2 2248.3,773.4C2250.8,833.6 2242.3,894.2 2226.9,952.4C2211.3,1010.7 2188.4,1066.6 2161.6,1120.1C2148.1,1146.8 2133.3,1172.9 2118,1198.4C2102.4,1223.9 2086,1248.8 2069,1273.1C2051.8,1297.4 2034,1321.1 2015.8,1344.4L1988.3,1378.7C1979.4,1389.8 1970.4,1400.9 1961.8,1412.3L1948.8,1429.3L1936.3,1446.7C1927.8,1458.2 1919.9,1470 1911.7,1481.7C1895.9,1505.4 1880.3,1529.3 1865.9,1554C1807.1,1652.1 1762.3,1758.6 1730.1,1871.5"/>
+                        
+                <path android:fillType="nonZero" android:pathData="M2250.8,599.2L1730.1,599.2L1730.1,1871.5L2250.8,1871.5ZM2250.8,599.2">
+                              
+                    <aapt:attr name="android:fillColor">
+                                    
+                        <gradient android:endX="1989.4" android:endY="1871.5" android:startX="1989.4" android:startY="599.2" android:type="linear">
+                                          
+                            <item android:color="#FFFF2000" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2100" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2200" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2200" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2300" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2400" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2700" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2800" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2900" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3300" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3500" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3700" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3900" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4800" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4900" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4B00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4C00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4D00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5F00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6000" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6100" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7200" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7500" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7600" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8400" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8500" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8800" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8C00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9600" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9800" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9A00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9B00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9B00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9D00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9E00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAD00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAE00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB200" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB400" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC000" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC100" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC400" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC500" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC800" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD400" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD400" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD600" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD900" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDA00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDB00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDD00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE500" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE600" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE900" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEA00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEB00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEC00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEC00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFED00" android:offset="1"/>
+                                        
+                        </gradient>
+                                  
+                    </aapt:attr>
+                            
+                </path>
+                      
+            </group>
+                
+        </group>
+          
+    </group>
+      
+    <group>
+            
+        <clip-path android:pathData="M3124,1390L3251,1390L3251,2599L3124,2599ZM3124,1390"/>
+            
+        <group>
+                  
+            <clip-path android:pathData="M3207.2,1390.6L3201.2,1409C3199.6,1415.3 3197.8,1421.4 3196.3,1427.6L3192.4,1446.2L3189.5,1464.9C3186.5,1490 3185,1515.1 3185,1540.3C3184.8,1590.6 3189.2,1641 3194.5,1691.4C3200,1741.7 3207.2,1792.1 3214.5,1842.4L3238.2,1994.3C3252.8,2097.5 3256.8,2204.3 3240.3,2308.8C3231.8,2361 3218.3,2412.4 3198.9,2461.3C3196.5,2467.4 3194.3,2473.5 3191.6,2479.5L3183.4,2497.4L3175.1,2515.2C3172.4,2521.1 3168.8,2526.7 3165.7,2532.4L3156.1,2549.5C3153,2555.1 3149.8,2560.8 3146.1,2566.2C3138.7,2577 3131.7,2587.8 3124.2,2598.4C3161.5,2501.7 3183.8,2403 3190.1,2303.1C3196.6,2203.3 3188.6,2103.2 3174.6,2003.2L3163.7,1927.2C3160.1,1901.6 3157.1,1875.8 3154.3,1850.1C3149.1,1798.4 3145.1,1746.6 3144.3,1694.4C3143.8,1642.3 3145.4,1589.8 3153.7,1537.7C3157.9,1511.7 3163.8,1485.8 3172.3,1460.8C3180.7,1435.8 3192.2,1411.8 3207.2,1390.6ZM3207.2,1390.6"/>
+                  
+            <group>
+                        
+                <clip-path android:pathData="M3207.2,1390.6L3201.2,1409C3199.6,1415.3 3197.8,1421.4 3196.3,1427.6L3192.4,1446.2L3189.5,1464.9C3186.5,1490 3185,1515.1 3185,1540.3C3184.8,1590.6 3189.2,1641 3194.5,1691.4C3200,1741.7 3207.2,1792.1 3214.5,1842.4L3238.2,1994.3C3252.8,2097.5 3256.8,2204.3 3240.3,2308.8C3231.8,2361 3218.3,2412.4 3198.9,2461.3C3196.5,2467.4 3194.3,2473.5 3191.6,2479.5L3183.4,2497.4L3175.1,2515.2C3172.4,2521.1 3168.8,2526.7 3165.7,2532.4L3156.1,2549.5C3153,2555.1 3149.8,2560.8 3146.1,2566.2C3138.7,2577 3131.7,2587.8 3124.2,2598.4C3161.5,2501.7 3183.8,2403 3190.1,2303.1C3196.6,2203.3 3188.6,2103.2 3174.6,2003.2L3163.7,1927.2C3160.1,1901.6 3157.1,1875.8 3154.3,1850.1C3149.1,1798.4 3145.1,1746.6 3144.3,1694.4C3143.8,1642.3 3145.4,1589.8 3153.7,1537.7C3157.9,1511.7 3163.8,1485.8 3172.3,1460.8C3180.7,1435.8 3192.2,1411.8 3207.2,1390.6"/>
+                        
+                <path android:fillType="nonZero" android:pathData="M3256.8,1390.6L3124.2,1390.6L3124.2,2598.4L3256.8,2598.4ZM3256.8,1390.6">
+                              
+                    <aapt:attr name="android:fillColor">
+                                    
+                        <gradient android:endX="3187.6" android:endY="2598.4" android:startX="3187.6" android:startY="1390.6" android:type="linear">
+                                          
+                            <item android:color="#FFFF2100" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2200" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2300" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2400" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2700" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2800" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2900" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2900" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2B00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3300" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3500" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3700" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3900" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4800" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4900" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4B00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4C00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4D00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5F00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6000" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6100" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6100" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7200" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7500" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7600" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8400" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8500" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8800" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8C00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9600" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9800" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9A00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9B00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9D00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9D00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9E00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAD00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAE00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB200" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB400" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC000" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC100" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC400" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC500" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC800" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCD00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFCF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD400" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD600" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD900" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDA00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDB00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDD00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE200" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE500" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE600" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE900" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEA00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEB00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEB00" android:offset="1"/>
+                                        
+                        </gradient>
+                                  
+                    </aapt:attr>
+                            
+                </path>
+                      
+            </group>
+                
+        </group>
+          
+    </group>
+      
+    <group>
+            
+        <clip-path android:pathData="M2296,407L2861,407L2861,1334L2296,1334ZM2296,407"/>
+            
+        <group>
+                  
+            <clip-path android:pathData="M2296.9,407.2C2372.3,461 2442.3,522.1 2506.9,589C2570.8,656.5 2629.2,730 2678.6,809.7C2727.9,889.3 2768.3,974.9 2797.4,1063.4C2826.8,1151.9 2847.1,1242.2 2860.8,1333.8C2821.4,1249.8 2788,1164.3 2750.4,1081.9C2713.4,999.1 2671.2,919.9 2624,843.5C2576.7,767.1 2524.1,693.8 2468.8,621.8C2413.1,550 2354.1,480.3 2296.9,407.2ZM2296.9,407.2"/>
+                  
+            <group>
+                        
+                <clip-path android:pathData="M2296.9,407.2C2372.3,461 2442.3,522.1 2506.9,589C2570.8,656.5 2629.2,730 2678.6,809.7C2727.9,889.3 2768.3,974.9 2797.4,1063.4C2826.8,1151.9 2847.1,1242.2 2860.8,1333.8C2821.4,1249.8 2788,1164.3 2750.4,1081.9C2713.4,999.1 2671.2,919.9 2624,843.5C2576.7,767.1 2524.1,693.8 2468.8,621.8C2413.1,550 2354.1,480.3 2296.9,407.2"/>
+                        
+                <path android:fillType="nonZero" android:pathData="M2860.8,407.2L2296.9,407.2L2296.9,1333.8L2860.8,1333.8ZM2860.8,407.2">
+                              
+                    <aapt:attr name="android:fillColor">
+                                    
+                        <gradient android:endX="2578.9" android:endY="1333.8" android:startX="2578.9" android:startY="407.2" android:type="linear">
+                                          
+                            <item android:color="#FFFF2400" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2700" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2800" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2900" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2B00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2C00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3300" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3500" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3700" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3900" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4800" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4900" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4B00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4C00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4D00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4D00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5F00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5F00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6000" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6100" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7200" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7500" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7600" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8400" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8500" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8800" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8C00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9600" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9800" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9800" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9A00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9B00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9D00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9E00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA600" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAD00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAE00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAE00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB200" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB400" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC000" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC100" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC400" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC500" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC800" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFCF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD400" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD600" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD900" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDA00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDB00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDD00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE500" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE600" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE900" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEA00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEA00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEB00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEC00" android:offset="1"/>
+                                        
+                        </gradient>
+                                  
+                    </aapt:attr>
+                            
+                </path>
+                      
+            </group>
+                
+        </group>
+          
+    </group>
+      
+    <group>
+            
+        <clip-path android:pathData="M1549,453L3227,453L3227,2893L1549,2893ZM1549,453"/>
+            
+        <group>
+                  
+            <clip-path android:pathData="M3226.4,1255.8C3075.3,1320.7 2934.1,1374.4 2842,1489.7C2728.5,1140.1 2697.1,873 2252.9,453.9C2267.9,551.8 2295.1,650.7 2296.8,750.7C2302.2,1063.2 2050.8,1349.8 1997.8,1420.3C1854.1,1611.9 1777.1,1820.6 1781.5,2051L1782.1,2084.1C1707.5,2019.2 1659.3,1907.8 1646.1,1765.6C1551.7,1883.5 1527.6,2097.4 1567.4,2244.7C1665.3,2605.8 1879,2794.1 2218.1,2878.6C2247.8,2886 2286.2,2890.5 2328,2892.8L2328,2889.9C2323.1,2889.1 2318.8,2888 2315.4,2886.9C2217.3,2852.9 2156.9,2800.2 2108.7,2726.8C2079.9,2682.8 2035.8,2603.9 2057.1,2500.8C2080,2559.6 2168.9,2613.9 2213.4,2627.4C2202,2613.4 2168.4,2544.4 2168.6,2484.4C2168.8,2405.6 2237.6,2333.1 2288.3,2253.5C2307,2224.1 2397.9,2132.9 2396,2002.9C2395.4,1961.3 2385.8,1920.1 2380.5,1879.4C2537.2,2053.8 2548.3,2164.9 2588.3,2310.3C2620.8,2262.3 2670.6,2240 2723.9,2213C2692.8,2257.7 2662.6,2286.4 2692.6,2511.2C2704,2597 2704.5,2680.4 2668,2758.6C2641.9,2814.5 2576.3,2873.6 2512.2,2887.6L2512.2,2890.9C2549.1,2888.4 2583.4,2884.8 2611.6,2880.5C2797.8,2852 2992,2705.4 3068,2567.4C3171.4,2379.4 3170.1,2179.1 3137.7,1972.8C3052.6,1432.4 3138.2,1363.2 3226.4,1255.8ZM3226.4,1255.8"/>
+                  
+            <group>
+                        
+                <clip-path android:pathData="M3226.4,1255.8C3075.3,1320.7 2934.1,1374.4 2842,1489.7C2728.5,1140.1 2697.1,873 2252.9,453.9C2267.9,551.8 2295.1,650.7 2296.8,750.7C2302.2,1063.2 2050.8,1349.8 1997.8,1420.3C1854.1,1611.9 1777.1,1820.6 1781.5,2051L1782.1,2084.1C1707.5,2019.2 1659.3,1907.8 1646.1,1765.6C1551.7,1883.5 1527.6,2097.4 1567.4,2244.7C1665.3,2605.8 1879,2794.1 2218.1,2878.6C2247.8,2886 2286.2,2890.5 2328,2892.8L2328,2889.9C2323.1,2889.1 2318.8,2888 2315.4,2886.9C2217.3,2852.9 2156.9,2800.2 2108.7,2726.8C2079.9,2682.8 2035.8,2603.9 2057.1,2500.8C2080,2559.6 2168.9,2613.9 2213.4,2627.4C2202,2613.4 2168.4,2544.4 2168.6,2484.4C2168.8,2405.6 2237.6,2333.1 2288.3,2253.5C2307,2224.1 2397.9,2132.9 2396,2002.9C2395.4,1961.3 2385.8,1920.1 2380.5,1879.4C2537.2,2053.8 2548.3,2164.9 2588.3,2310.3C2620.8,2262.3 2670.6,2240 2723.9,2213C2692.8,2257.7 2662.6,2286.4 2692.6,2511.2C2704,2597 2704.5,2680.4 2668,2758.6C2641.9,2814.5 2576.3,2873.6 2512.2,2887.6L2512.2,2890.9C2549.1,2888.4 2583.4,2884.8 2611.6,2880.5C2797.8,2852 2992,2705.4 3068,2567.4C3171.4,2379.4 3170.1,2179.1 3137.7,1972.8C3052.6,1432.4 3138.2,1363.2 3226.4,1255.8"/>
+                        
+                <path android:fillType="nonZero" android:pathData="M3226.4,453.9L1527.6,453.9L1527.6,2892.8L3226.4,2892.8ZM3226.4,453.9">
+                              
+                    <aapt:attr name="android:fillColor">
+                                    
+                        <gradient android:endX="2387.7" android:endY="2892.8" android:startX="2387.7" android:startY="453.9" android:type="linear">
+                                          
+                            <item android:color="#FFFF1F00" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2000" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2100" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2100" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2200" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2300" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2400" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2500" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2600" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2700" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2800" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2900" android:offset="0"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF2F00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3000" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3100" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3200" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3300" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3400" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3500" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3600" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3700" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3800" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3900" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3A00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3B00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3C00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3D00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3E00" android:offset="0.1"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF3F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4300" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4400" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4500" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4600" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4700" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4800" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4900" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4A00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4B00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4B00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4C00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4D00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4E00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF4F00" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5000" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5100" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5200" android:offset="0.2"/>
+                                          
+                            <item android:color="#FFFF5300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5800" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5900" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5A00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5B00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5C00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5D00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5E00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF5F00" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6000" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6000" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6100" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6200" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6300" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6400" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6500" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6600" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6700" android:offset="0.3"/>
+                                          
+                            <item android:color="#FFFF6800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6D00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6E00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF6F00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7000" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7100" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7200" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7300" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7400" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7500" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7600" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7600" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7700" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7800" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7900" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7A00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7B00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7C00" android:offset="0.4"/>
+                                          
+                            <item android:color="#FFFF7D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF7F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8100" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8200" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8300" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8400" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8500" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8600" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8700" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8800" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8900" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8A00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8B00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8C00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8D00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8E00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF8F00" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9000" android:offset="0.5"/>
+                                          
+                            <item android:color="#FFFF9100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9600" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9700" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9800" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9900" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9A00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9B00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9C00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9D00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9E00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFF9F00" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA000" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA100" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA200" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA300" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA400" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA500" android:offset="0.6"/>
+                                          
+                            <item android:color="#FFFFA600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFA900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAA00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAB00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAC00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAD00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAE00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFAF00" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB000" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB100" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB200" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB300" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB400" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB500" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB600" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB700" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB800" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFB900" android:offset="0.7"/>
+                                          
+                            <item android:color="#FFFFBA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFBF00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC000" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC100" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC200" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC300" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC400" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC500" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC600" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC700" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC800" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFC900" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCA00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCB00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCC00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCD00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCE00" android:offset="0.8"/>
+                                          
+                            <item android:color="#FFFFCF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD400" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD500" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD600" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD700" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD800" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFD900" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDA00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDB00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDB00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDC00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDD00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDE00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFDF00" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE000" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE100" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE200" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE300" android:offset="0.9"/>
+                                          
+                            <item android:color="#FFFFE400" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE500" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE600" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE700" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE800" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFE900" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEA00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEB00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEC00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEC00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFED00" android:offset="1"/>
+                                          
+                            <item android:color="#FFFFEE00" android:offset="1"/>
+                                        
+                        </gradient>
+                                  
+                    </aapt:attr>
+                            
+                </path>
+                      
+            </group>
+                
+        </group>
+          
+    </group>
+    
 </vector>

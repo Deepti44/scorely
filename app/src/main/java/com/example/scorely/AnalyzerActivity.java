@@ -28,6 +28,9 @@ import com.github.mikephil.charting.data.PieEntry;
 import com.github.mikephil.charting.formatter.IndexAxisValueFormatter;
 import com.github.mikephil.charting.utils.ColorTemplate;
 import com.google.android.material.slider.Slider;
+import com.google.firebase.auth.FirebaseAuth;
+import com.google.firebase.auth.FirebaseUser;
+
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Date;
@@ -59,14 +62,23 @@ public class AnalyzerActivity extends AppCompatActivity {
 
     // Database Helper
     private DatabaseHelper dbHelper;
+    private String currentUserId;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main); // Make sure this matches your XML file name
+        setContentView(R.layout.activity_main);
 
-        // Initialize Database Helper
-        dbHelper = new DatabaseHelper(this);
+        FirebaseUser currentUser = FirebaseAuth.getInstance().getCurrentUser();
+        if (currentUser != null) {
+            currentUserId = currentUser.getUid();
+            dbHelper = new DatabaseHelper(this, currentUserId);
+        } else {
+            // Handle the case where the user is not logged in
+            Toast.makeText(this, "You must be logged in to save entries.", Toast.LENGTH_SHORT).show();
+            finish();
+            return;
+        }
 
         // Initialize UI components
         cardResults = findViewById(R.id.card_results);
@@ -253,7 +265,7 @@ public class AnalyzerActivity extends AppCompatActivity {
         String suggestionsStr = TextUtils.join(";;", suggestions); // Delimiter for suggestions
 
         // --- Save to SharedPreferences (for Dashboard/Today's Summary) ---
-        SharedPreferences prefs = getSharedPreferences("DailySummary", Context.MODE_PRIVATE);
+        SharedPreferences prefs = getSharedPreferences("DailySummary_" + currentUserId, Context.MODE_PRIVATE);
         SharedPreferences.Editor editor = prefs.edit();
         editor.putString("date", date);
         editor.putFloat("sleep", sleep);
@@ -385,4 +397,3 @@ public class AnalyzerActivity extends AppCompatActivity {
         barChart.invalidate(); // Refresh the chart
     }
 }
-
